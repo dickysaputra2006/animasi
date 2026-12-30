@@ -1,0 +1,91 @@
+{
+ "cerita": "..",
+ "nama": "style2_eps01_ibu_dipecat",
+ "seri": "Premiera",
+ "episode": 1,
+ "judul_hook": "Anak ini mau memecat ibunya",
+ "hook": {
+  "dari_kata": 34,
+  "awal": 0.08,
+  "detik": 3.0,
+  "y": 0.77,
+  "tulisan": [
+   {
+    "kata": 34,
+    "baris": [
+     "SIAPA YANG",
+     "MAU DIPECAT?"
+    ],
+    "sorot": [
+     1
+    ]
+   },
+   {
+    "kata": 38,
+    "baris": [
+     "IBU SAYA."
+    ],
+    "sorot": [
+     0
+    ]
+   }
+  ],
+  "kamera": {
+   "7": {
+    "zoom": [
+     1.0,
+     1.1
+    ]
+   }
+  }
+ },
+ "sampul": {
+  "baris": [
+   "SAYA PECAT",
+   "IBU SAYA"
+  ],
+  "rasio": [
+   "9x16"
+  ],
+  "detik": 40.0,
+  "9x16": {
+   "y": 0.83
+  },
+  "lencana": {
+   "9x16": [
+    0.5,
+    0.075
+   ]
+  }
+ },
+ "youtube": {
+  "judul": "Eps 1: Anak Ini Mau Memecat Ibunya | Animasi 3D",
+  "caption": "Bimo, sembilan tahun, datang ke kios pengetikan dengan dua belas ribu rupiah dan satu permintaan: surat pemecatan untuk ibunya.\nDia sudah mencatat semua kesalahannya. Nomor satu, Ibu selalu memotong pinggiran roti.\n\nTonton sampai surat itu dibacakan.\n\nKalau kamu boleh menulis satu surat untuk orang di rumah, isinya apa?",
+  "tagar": [
+   "animasi3d",
+   "ceritakeluarga",
+   "ceritapendek"
+  ],
+  "tag": [
+   "animasi 3d",
+   "animasi 3d indonesia",
+   "cerita keluarga",
+   "cerita sedih",
+   "cerita haru",
+   "cerita pendek",
+   "kartun indonesia",
+   "kakak adik",
+   "surat pemecatan",
+   "premiera"
+  ]
+ },
+ "tiktok": {
+  "caption": "Eps 1: Bimo, sembilan tahun, mau memecat ibunya. Daftar kesalahannya sudah dia catat, nomor satu soal pinggiran roti. Tonton sampai suratnya dibacakan. Kalau kamu menulis surat untuk orang di rumah, isinya apa?",
+  "tagar": [
+   "animasi3d",
+   "ceritakeluarga",
+   "ceritaharu",
+   "animasiindonesia"
+  ]
+ }
+}

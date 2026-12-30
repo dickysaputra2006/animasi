@@ -1,0 +1,39 @@
+{
+ "judul": "Saya Mau Memecat Ibu Saya",
+ "sorot": [],
+ "tempo": [
+  1.1,
+  1.04,
+  1.07,
+  1.07,
+  1.13
+ ],
+ "awal": 0.3,
+ "ekor": 2.8,
+ "jeda_umum": {
+  "koma": 0.24,
+  "kalimat": 0.38,
+  "paragraf": 0.55,
+  "bagian": 0.7
+ },
+ "jeda": {
+  "ibu saya tanganku": 0.55,
+  "tanganku berhenti": 0.75,
+  "ya jadi kakak": 0.7,
+  "tiga tahun lalu": 0.9,
+  "utuh": 1.25,
+  "aku menyodorkan tisu": 1.15,
+  "kalau kakak nggak lolos": 0.6,
+  "hari minggu aku membuka kios sedikit": 1.0,
+  "nggak tahu lalu": 0.45,
+  "sampai kios": 0.8
+ },
+ "akhir": 413.96,
+ "keraskan": {
+  "utuh": 6
+ },
+ "ikuti": [
+  1057,
+  1070
+ ]
+}

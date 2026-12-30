@@ -1,0 +1,11 @@
+.venv/
+.venv-ucap/
+.model-whisper/
+__pycache__/
+*.nbc
+*.nbi
+cerita/*/klip*/
+cerita/*/audio/*.wav
+cerita/contoh-*/
+cerita/*/hasil/*_sementara*
+hasil-uji/
